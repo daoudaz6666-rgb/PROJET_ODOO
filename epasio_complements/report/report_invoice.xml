@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Mentions fiscales du client sur la facture standard : RCCM, IFU, division fiscale, régime -->
+    <template id="report_invoice_document_epasio" inherit_id="account.report_invoice_document">
+        <xpath expr="//div[@id='informations']" position="before">
+            <t t-set="epasio_client" t-value="o.partner_id.commercial_partner_id"/>
+            <div class="mb-3 small" name="epasio_mentions_fiscales"
+                 t-if="epasio_client.company_registry or epasio_client.vat or epasio_client.epasio_division_fiscale or epasio_client.epasio_regime_imposition">
+                <span t-if="epasio_client.company_registry">N° RCCM : <span t-out="epasio_client.company_registry"/><br/></span>
+                <span t-if="epasio_client.vat">N° IFU : <span t-out="epasio_client.vat"/><br/></span>
+                <span t-if="epasio_client.epasio_division_fiscale">Division fiscale : <span t-out="epasio_client.epasio_division_fiscale"/><br/></span>
+                <span t-if="epasio_client.epasio_regime_imposition">Régime d'imposition : <span t-out="epasio_client.epasio_regime_imposition"/></span>
+            </div>
+        </xpath>
+    </template>
+</odoo>

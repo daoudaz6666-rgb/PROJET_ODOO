@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="maintenance_equipment_view_form_epasio" model="ir.ui.view">
+        <field name="name">maintenance.equipment.form.epasio</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Affectation et heures" name="epasio">
+                    <group>
+                        <group string="Affectation actuelle (proposée sur les relevés)">
+                            <field name="epasio_site_id"/>
+                            <field name="epasio_activite_id"/>
+                            <field name="epasio_sale_line_id"/>
+                            <field name="epasio_purchase_line_id"/>
+                        </group>
+                        <group string="Compteur et maintenance">
+                            <field name="epasio_compteur_heures"/>
+                            <field name="epasio_conso_horaire"/>
+                            <field name="epasio_intervalle_revision"/>
+                            <field name="epasio_heures_derniere_revision"/>
+                        </group>
+                    </group>
+                    <separator string="Documents à échéance (assurance, visite technique…)"/>
+                    <field name="epasio_document_ids" context="{'default_equipment_id': id}">
+                        <list editable="bottom">
+                            <field name="type"/>
+                            <field name="name"/>
+                            <field name="date_expiration"/>
+                            <field name="statut"/>
+                            <field name="responsable_id"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

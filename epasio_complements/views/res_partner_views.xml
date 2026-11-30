@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_partner_view_form_epasio" model="ir.ui.view">
+        <field name="name">res.partner.form.epasio</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Mentions fiscales" name="epasio_fiscal" invisible="not is_company">
+                    <group>
+                        <group>
+                            <field name="company_registry" string="N° RCCM"/>
+                            <field name="vat" string="N° IFU"/>
+                        </group>
+                        <group>
+                            <field name="epasio_division_fiscale"/>
+                            <field name="epasio_regime_imposition"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

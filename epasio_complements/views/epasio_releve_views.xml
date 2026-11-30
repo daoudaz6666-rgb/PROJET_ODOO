@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="epasio_releve_view_list" model="ir.ui.view">
+        <field name="name">epasio.releve.list</field>
+        <field name="model">epasio.releve</field>
+        <field name="arch" type="xml">
+            <list editable="top" decoration-danger="etat == 'panne'" decoration-warning="etat == 'attente'">
+                <field name="date"/>
+                <field name="equipment_id"/>
+                <field name="site_id" optional="show"/>
+                <field name="activite_id" optional="show"/>
+                <field name="heures" sum="Total"/>
+                <field name="carburant" sum="Total"/>
+                <field name="conso_horaire" optional="hide"/>
+                <field name="etat"/>
+                <field name="operateur_id" optional="show"/>
+                <field name="note" optional="show"/>
+                <field name="sale_line_id" optional="hide"/>
+                <field name="purchase_line_id" optional="hide"/>
+                <field name="proprietaire_id" optional="hide"/>
+                <field name="company_id" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="epasio_releve_view_search" model="ir.ui.view">
+        <field name="name">epasio.releve.search</field>
+        <field name="model">epasio.releve</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="equipment_id"/>
+                <field name="site_id"/>
+                <field name="activite_id"/>
+                <field name="operateur_id"/>
+                <field name="proprietaire_id"/>
+                <filter name="aujourdhui" string="Aujourd'hui"
+                        domain="[('date', '=', context_today().strftime('%Y-%m-%d'))]"/>
+                <filter name="en_panne" string="En panne" domain="[('etat', '=', 'panne')]"/>
+                <filter name="sous_traitants" string="Engins de sous-traitants" domain="[('proprietaire_id', '!=', False)]"/>
+                <separator/>
+                <filter name="date" string="Date" date="date"/>
+                <group>
+                    <filter name="par_site" string="Site" context="{'group_by': 'site_id'}"/>
+                    <filter name="par_activite" string="Activité" context="{'group_by': 'activite_id'}"/>
+                    <filter name="par_engin" string="Engin" context="{'group_by': 'equipment_id'}"/>
+                    <filter name="par_mois" string="Mois" context="{'group_by': 'date:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="epasio_releve_view_pivot" model="ir.ui.view">
+        <field name="name">epasio.releve.pivot</field>
+        <field name="model">epasio.releve</field>
+        <field name="arch" type="xml">
+            <pivot string="Synthèse des relevés">
+                <field name="activite_id" type="row"/>
+                <field name="equipment_id" type="row"/>
+                <field name="date" interval="month" type="col"/>
+                <field name="heures" type="measure"/>
+                <field name="carburant" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="epasio_releve_view_graph" model="ir.ui.view">
+        <field name="name">epasio.releve.graph</field>
+        <field name="model">epasio.releve</field>
+        <field name="arch" type="xml">
+            <graph string="Heures par activité" type="bar">
+                <field name="activite_id"/>
+                <field name="heures" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="epasio_releve_action" model="ir.actions.act_window">
+        <field name="name">Relevés journaliers</field>
+        <field name="res_model">epasio.releve</field>
+        <field name="view_mode">list,pivot,graph</field>
+        <field name="context">{'search_default_date': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Saisissez les heures et le carburant de chaque engin.</p>
+            <p>Les heures s'ajoutent automatiquement aux quantités livrées (facturation de la mine)
+               et reçues (contrôle des sous-traitants) des commandes liées à l'engin.</p>
+        </field>
+    </record>
+
+    <record id="epasio_releve_action_synthese" model="ir.actions.act_window">
+        <field name="name">Synthèse des relevés</field>
+        <field name="res_model">epasio.releve</field>
+        <field name="view_mode">pivot,graph,list</field>
+    </record>
+</odoo>

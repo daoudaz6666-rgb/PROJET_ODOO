@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_epasio_releves_root" name="Relevés" parent="maintenance.menu_maintenance_title" sequence="2"/>
+    <menuitem id="menu_epasio_releves" name="Relevés journaliers" parent="menu_epasio_releves_root"
+              action="epasio_releve_action" sequence="10"/>
+    <menuitem id="menu_epasio_synthese" name="Synthèse des relevés" parent="menu_epasio_releves_root"
+              action="epasio_releve_action_synthese" sequence="20"/>
+    <menuitem id="menu_epasio_documents" name="Documents à échéance" parent="menu_epasio_releves_root"
+              action="epasio_document_action" sequence="30"/>
+</odoo>
