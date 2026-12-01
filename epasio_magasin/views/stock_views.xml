@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Type d'opération : case « Engin obligatoire » -->
+    <record id="view_picking_type_form_epasio" model="ir.ui.view">
+        <field name="name">stock.picking.type.form.epasio</field>
+        <field name="model">stock.picking.type</field>
+        <field name="inherit_id" ref="stock.view_picking_type_form"/>
+        <field name="arch" type="xml">
+            <field name="sequence_code" position="after">
+                <field name="epasio_engin_requis"/>
+            </field>
+        </field>
+    </record>
+
+    <!-- Bon de sortie : champ Engin -->
+    <record id="view_picking_form_epasio" model="ir.ui.view">
+        <field name="name">stock.picking.form.epasio</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+            <field name="picking_type_id" position="after">
+                <field name="epasio_engin_requis" invisible="1"/>
+                <field name="epasio_equipment_id" invisible="not epasio_engin_requis"
+                       required="epasio_engin_requis" readonly="state in ('done', 'cancel')"
+                       options="{'no_create': True}"/>
+                <field name="epasio_site_id" invisible="not epasio_equipment_id"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="view_picking_list_epasio" model="ir.ui.view">
+        <field name="name">stock.picking.list.epasio</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.vpicktree"/>
+        <field name="arch" type="xml">
+            <field name="partner_id" position="after">
+                <field name="epasio_equipment_id" optional="show"/>
+            </field>
+        </field>
+    </record>
+
+    <!-- Rapport : consommations par engin -->
+    <record id="view_epasio_conso_list" model="ir.ui.view">
+        <field name="name">stock.move.epasio.conso.list</field>
+        <field name="model">stock.move</field>
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0">
+                <field name="date"/>
+                <field name="reference"/>
+                <field name="epasio_equipment_id"/>
+                <field name="epasio_site_id" optional="show"/>
+                <field name="product_id"/>
+                <field name="quantity" sum="Total"/>
+                <field name="product_uom" groups="uom.group_uom"/>
+                <field name="company_currency_id" column_invisible="1"/>
+                <field name="value" sum="Total" widget="monetary" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_epasio_conso_pivot" model="ir.ui.view">
+        <field name="name">stock.move.epasio.conso.pivot</field>
+        <field name="model">stock.move</field>
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+            <pivot sample="1">
+                <field name="epasio_equipment_id" type="row"/>
+                <field name="date" interval="month" type="col"/>
+                <field name="quantity" type="measure"/>
+                <field name="value" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="view_epasio_conso_graph" model="ir.ui.view">
+        <field name="name">stock.move.epasio.conso.graph</field>
+        <field name="model">stock.move</field>
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+            <graph type="bar" sample="1">
+                <field name="epasio_equipment_id"/>
+                <field name="value" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="view_epasio_conso_search" model="ir.ui.view">
+        <field name="name">stock.move.epasio.conso.search</field>
+        <field name="model">stock.move</field>
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+            <search string="Consommations">
+                <field name="epasio_equipment_id"/>
+                <field name="product_id"/>
+                <field name="epasio_site_id"/>
+                <filter string="Ce mois-ci" name="ce_mois" date="date"/>
+                <separator/>
+                <filter string="Engin" name="grp_engin" context="{'group_by': 'epasio_equipment_id'}"/>
+                <filter string="Site" name="grp_site" context="{'group_by': 'epasio_site_id'}"/>
+                <filter string="Article" name="grp_article" context="{'group_by': 'product_id'}"/>
+                <filter string="Catégorie d'article" name="grp_categ" context="{'group_by': 'epasio_categ_id'}"/>
+                <filter string="Mois" name="grp_mois" context="{'group_by': 'date:month'}"/>
+                <filter string="Année" name="grp_annee" context="{'group_by': 'date:year'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_epasio_consommations" model="ir.actions.act_window">
+        <field name="name">Consommations par engin</field>
+        <field name="res_model">stock.move</field>
+        <field name="view_mode">pivot,list,graph</field>
+        <field name="domain">[('epasio_equipment_id', '!=', False), ('state', '=', 'done')]</field>
+        <field name="context">{'search_default_grp_engin': 1}</field>
+        <field name="search_view_id" ref="view_epasio_conso_search"/>
+        <field name="view_ids" eval="[(5, 0, 0),
+            (0, 0, {'view_mode': 'pivot', 'view_id': ref('view_epasio_conso_pivot')}),
+            (0, 0, {'view_mode': 'list', 'view_id': ref('view_epasio_conso_list')}),
+            (0, 0, {'view_mode': 'graph', 'view_id': ref('view_epasio_conso_graph')})]"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Aucune sortie de magasin validée</p>
+            <p>Chaque bon « Sortie magasin » validé, avec son engin, apparaît ici.</p>
+        </field>
+    </record>
+
+    <menuitem id="menu_epasio_consommations" name="Consommations par engin"
+              parent="stock.menu_warehouse_report" action="action_epasio_consommations" sequence="5"/>
+</odoo>
