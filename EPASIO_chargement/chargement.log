@@ -1,0 +1,486 @@
+2026-12-03 10:00:17,678 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,690 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,701 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,726 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,745 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,785 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,804 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,811 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,840 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,872 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,896 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,916 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,925 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,937 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,945 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,957 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:17,980 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,000 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,010 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,021 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,033 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,040 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,063 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,087 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,110 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,139 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,148 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,178 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,204 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,222 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,238 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,252 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,260 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,274 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,288 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,314 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,322 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,334 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,346 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,359 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,371 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,390 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,401 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,417 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,431 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,440 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,451 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,471 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,484 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,493 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,520 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,531 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,536 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,550 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,565 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,582 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,595 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,610 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,620 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:18,626 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:24,581 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:24,586 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:24,590 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:24,594 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:32,967 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:32,972 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:32,976 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "Mitchell Admin" <admin@example.com> as fallback 
+2026-12-03 10:00:32,980 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:32,983 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:32,987 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:32,990 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:32,993 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:32,996 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+2026-12-03 10:00:32,999 332 WARNING daoudaz6666-rgb-projet-odoo-main-43225258 odoo.addons.base.models.ir_mail_server: The from filter of the CLI configuration does not match the notification email or the user email, using "OdooBot" <odoobot@example.com> as fallback 
+Installation de : sale_management, project, l10n_bf (quelques minutes)...
+  sale_management      installed
+  account              installed
+  stock                installed
+  purchase             installed
+  project              installed
+  hr                   installed
+  maintenance          installed
+  purchase_stock       installed
+  epasio_complements   installed
+  epasio_magasin       installed
+  l10n_bf              installed
+Applications installées.
+Société « BF Company » renommée EPASIO.
+Société utilisée : EPASIO (plan bf, devise XOF)
+
+1. Analytique
+  + Plan Sites
+  + Plan Activités
+  + Site Wona
+  + Site Bagassi
+  + Site Manga
+  + Site Houndé
+  + Site Bureau
+  + Activité UG DANGOUNA
+  + Activité WONA UG
+  + Activité SIOU UG
+  + Activité USINE
+  + Activité Mining
+  + Activité Mining ADT
+  + Activité TSF
+  + Activité Rock Buttress
+  + Activité TDRT
+  + Activité Tour à lumière
+
+2. Position fiscale
+  + Position fiscale « Fournisseur non assujetti à la TVA »
+  + Taxe « TVA 0 % (fournisseur non assujetti) » remplaçant la TVA 18 % d'achat
+
+3. Client
+  + SEMAFO BURKINA FASO SA
+
+4. Fournisseurs
+  + BZ Cleaning
+  +   RIB BCB 50114464101
+  + Nerwaya Transport Logistics
+  +   RIB ECOBANK 170453123001
+  + Don Maike
+  +   RIB ECOBANK 117152791900159
+  + Gout d'Afrique
+  + EOKF
+  +   RIB ECOBANK 170900796001
+  + GGK Group
+  + DONKINO BTP SARL
+  +   RIB WBI 000 105981701 55
+  + GTPB
+  + Wendtoin
+  +   RIB Coris Bank 040876024101 56
+  + Entreprise Sombe
+  + EJF
+  + Sourougou Salifou
+  + Boulangerie Matene Yedan
+  + Lalalé et Frère
+  + Hassan Nitiema
+  + RAMDE
+  + Soludar
+  + Athena Space
+  + Wokevoin Bus
+  + Sahel Innova Plus
+  + Dailiz Transport
+  + LTL
+  + Central des Affaires
+  + Fluiconecto
+  + Loro Tongo
+  + G.Z Services
+  + Construction Métallique Wend-Toumdé
+  + Osher Group
+  + Maintenance Solution
+  + Palais des Jantes
+  + Tans OTF
+  + Auto Master
+  + All Service Africa
+  + Kon Tass Business
+  + ICMG
+  + Ouanga Ablassé
+  + 2S Caterpillar
+  + SFAE
+  + Yatenga Informatique
+  + Arouneson Global Service
+  + Afrix Pro
+
+5. Articles
+  + Location Dumper articulé (ADT)
+  + Location Excavatrice
+  + Location Niveleuse (grader)
+  + Location Chargeuse sur pneus
+  + Location Camion benne
+  + Location Bulldozer
+  + Location Pelle hydraulique
+  + Location Citerne à eau
+  + Location Citerne à gasoil
+  + Location Compacteur
+  + Location Tour d'éclairage
+  + Flagman / Spotter
+  + Mobilisation d'engin
+  + Pièces de rechange
+  + Pneus
+  + EPI
+  + Huile et lubrifiants
+  + Réparation et soudure
+  + Matériel informatique
+  + Location d'engins (sous-traitant)
+  + Prestation de service
+  + Retenue : repas opérateurs
+  + Retenue : carburant
+  + Retenue : pièces
+  + Retenue : dépenses imputées
+
+6. Engins
+  + DT-02-EP
+  + DT-03-EP
+  + DT-04-EP
+  + DT-05-EP
+  + DT-06-EP
+  + DT-07-EP
+  + EX-01-EP
+  + EX-03-RB-EP
+  + EX-05-EP
+  + EX-06-EP
+  + GR-04-EP
+  + NIVELEUSE 140 H
+  + WL-02-EP
+  + WL-03-EP
+  + WL-04-EP
+  + WL-05-EP
+  + WL-06-EP
+  + CHARGEUSE 966 CAT
+  + DZ-07-EP
+  + PELLE PC 345
+  + PELLE PC 349
+  + LP-01
+  + LP-02
+  + BULL D8R CAT 01
+  + BULL D8R CAT 02
+  + BULL D8R CAT 03
+  + BULL D8R CAT 04
+  + BULL D8R CAT 05
+  + BULL D8R CAT 06
+  + BULL D8R CAT 07
+  + TT01
+  + TT02
+  + TT03
+  + TT04
+  + TT05
+  + TT06
+  + TT07
+  + TT08
+  + TT09
+  + TT10
+  + TT11
+  + TT12
+  + TT13
+  + TT14
+  + TT15
+  + TT16
+  + TT17
+  + TT18
+  + TT19 (propriétaire : RAMDE)
+  + TT20 (propriétaire : Sourougou Salifou)
+  + TT21 (propriétaire : Sourougou Salifou)
+  + TT22 (propriétaire : Lalalé et Frère)
+  + TT23 (propriétaire : Hassan Nitiema)
+  + TT24 (propriétaire : Dailiz Transport)
+  + TT25 (propriétaire : Dailiz Transport)
+  + TT26 (propriétaire : Dailiz Transport)
+  + TT27 (propriétaire : Boulangerie Matene Yedan)
+  + TT28 (propriétaire : Boulangerie Matene Yedan)
+  + TT29 (propriétaire : Sahel Innova Plus)
+  + TT30
+
+7. Commande et facture SEMAFO d'octobre 2026
+  + Commande S00028 (42 lignes) et facture brouillon : HT 381 294 300, TVA 68 632 974, TTC 449 927 274 FCFA
+
+8. Factures SEMAFO de septembre (suivi des PO)
+  + Facture 75/09/2026 : 105 093 450 FCFA HT – en attente de PO
+  + Facture 76/09/2026 : 134 452 150 FCFA HT – en attente de PO
+  + Facture 77/09/2026 : 188 760 150 FCFA HT – PO 41196582
+  + Facture 82/09/2026 : 12 400 000 FCFA HT – en attente de PO
+  + Facture 83/09/2026 : 129 990 600 FCFA HT – en attente de PO
+  + Facture 84/09/2026 : 144 672 775 FCFA HT – en attente de PO
+
+9. Factures fournisseurs de pièces non payées
+  + 24 factures créées, total 71 659 735 FCFA (fichier : 24 factures, 71 659 735)
+
+10. Factures prestataires / loueurs à payer (Paiement.xlsx)
+  + BZ Cleaning : 2 100 000 HT (TVA 18 %, avoir de retenues 119 000)
+  + Nerwaya Transport Logistics : 3 970 000 HT (TVA du fichier (26 500) à vérifier)
+  + Don Maike : 2 015 000 HT (TVA 18 %, avoir de retenues 57 000)
+  + Gout d'Afrique : 7 204 000 HT (sans TVA, avoir de retenues 100 000)
+  + EOKF : 5 057 500 HT (TVA 18 %, avoir de retenues 57 000)
+  + GGK Group : 1 395 000 HT (sans TVA)
+  + DONKINO BTP SARL : 7 310 000 HT (TVA 18 %, avoir de retenues 710 000)
+  + GTPB : 13 020 000 HT (sans TVA, avoir de retenues 575 000)
+  + Wendtoin : 3 100 000 HT (sans TVA, avoir de retenues 5 752 500, AVANCE de 7 500 000 à lettrer (paiement d'avance à saisir))
+  + Entreprise Sombe : 450 000 HT (sans TVA)
+  + EJF : 1 665 000 HT (TVA 18 %, avoir de retenues 170 500)
+  + Sourougou Salifou : 3 575 000 HT (sans TVA, avoir de retenues 67 000)
+  + Boulangerie Matene Yedan : 110 000 HT (sans TVA, avoir de retenues 623 500)
+  + Lalalé et Frère : 1 155 000 HT (sans TVA, avoir de retenues 197 000)
+  + Hassan Nitiema : 1 100 000 HT (sans TVA, avoir de retenues 211 000)
+  + RAMDE : 1 232 000 HT (sans TVA, avoir de retenues 754 000)
+  + Soludar : 1 560 000 HT (TVA 18 %, avoir de retenues 488 000)
+  + Athena Space : 1 500 000 HT (TVA 18 %, avoir de retenues 780 000)
+  + Wokevoin Bus : 1 200 000 HT (TVA 18 %)
+
+Terminé. Factures créées en brouillon : vérifiez-les avant de les valider.
+Non repris (à saisir) : soldes d'ouverture (caisse, banque), retenue à la source 5 % (module Withholding Tax à configurer), avance Wendtoin, engins sans code (citernes, compacteurs, Sinotruck TSF).
+Données enregistrées.
+Société utilisée : EPASIO
+  + BULL KOMATSU 155A-05 (Bulldozer)
+  + COMPACTEUR SMOOTH 01 (Compacteur)
+  + COMPACTEUR SMOOTH 02 (Compacteur)
+  + COMPACTEUR SMOOTH 03 (Compacteur)
+  + COMPACTEUR SHEEP FOOT 01 (Compacteur)
+  + COMPACTEUR SHEEP FOOT 02 (Compacteur)
+  + CITERNE A EAU 01 (Citerne)
+  + CITERNE A EAU 02 (Citerne)
+  + CITERNE A EAU 03 (Citerne)
+  + CITERNE A GASOIL 01 (Citerne)
+
+Créés : 0 catégorie(s), 0 propriétaire(s), 10 engin(s).
+Total des engins de la société EPASIO : 70, dont 11 de sous-traitants.
+Engins enregistrés.
+Société utilisée : EPASIO
+  + Plan analytique Métiers
+    Métiers : Transport de minerais
+    Métiers : Location d'engins
+    Métiers : Vente d'engins et commerce général
+    Métiers : Sable et gravillons
+  + Projet Wona (site Wona, client SEMAFO BURKINA FASO SA)
+  + Projet Bagassi (site Bagassi)
+  + Projet Manga (site Manga)
+  + Projet Houndé (site Houndé)
+
+Créés : 1 plan(s) analytique(s), 4 compte(s), 4 projet(s).
+À confirmer avec EPASIO : les clients de Bagassi, Manga et Houndé, et le 4e projet annoncé par la DAF.
+Projets enregistrés.
+Société utilisée : EPASIO
+
+Créés : 0 client(s), 0 fournisseur(s), 0 RIB.
+Contacts enregistrés.
+Société utilisée : EPASIO
+  ~ Location Dumper articulé (ADT) : prix par défaut 126 000 FCFA
+  ~ Location Excavatrice : prix par défaut 115 000 FCFA
+  ~ Location Niveleuse (grader) : prix par défaut 69 850 FCFA
+  ~ Location Chargeuse sur pneus : prix par défaut 99 500 FCFA
+  ~ Location Camion benne : prix par défaut 33 000 FCFA
+  ~ Location Bulldozer : prix par défaut 110 000 FCFA
+  ~ Location Pelle hydraulique : prix par défaut 100 000 FCFA
+  ~ Location Citerne à eau : prix par défaut 23 750 FCFA
+  ~ Location Citerne à gasoil : prix par défaut 40 500 FCFA
+  ~ Location Compacteur : prix par défaut 52 500 FCFA
+  ~ Location Tour d'éclairage : prix par défaut 200 000 FCFA
+  ~ Flagman / Spotter : prix par défaut 175 000 FCFA
+  ~ Mobilisation d'engin : prix par défaut 1 500 000 FCFA
+  + Transport de minerais (camion benne) (h, 33 000 FCFA)
+  + Transport de minerais (à la tonne) (t, prix à fixer FCFA)
+  + Sable (fourniture et livraison) (m3, prix à fixer FCFA)
+  + Gravillons (fourniture et livraison) (m3, prix à fixer FCFA)
+
+Créés : 5 catégorie(s), 4 produit(s) ; 13 prix par défaut posé(s).
+À fixer par EPASIO : prix du sable, des gravillons et du transport à la tonne.
+Produits enregistrés.
+Factures de démonstration supprimées dans EPASIO : 24
+Produits de démonstration archivés : 55
+Produits actifs restants : EPI, Flagman / Spotter, Gravillons (fourniture et livraison), Huile et lubrifiants, Location Bulldozer, Location Camion benne, Location Chargeuse sur pneus, Location Citerne à eau, Location Citerne à gasoil, Location Compacteur, Location Dumper articulé (ADT), Location Excavatrice, Location Niveleuse (grader), Location Pelle hydraulique, Location Tour d'éclairage, Location d'engins (sous-traitant), Matériel informatique, Mobilisation d'engin, Pièces de rechange, Pneus, Prestation de service, Retenue : carburant, Retenue : dépenses imputées, Retenue : pièces, Retenue : repas opérateurs, Réparation et soudure, Sable (fourniture et livraison), Transport de minerais (camion benne), Transport de minerais (à la tonne)
+Société utilisée : EPASIO
+Journal créé : Caisse (CAI)
+Enregistrement des 286 mouvements de caisse (1 à 2 minutes)...
+Mouvements enregistrés, affectation aux sites...
+
+Relevé « Caisse mars 2026 (J. Sanou) » : 286 lignes, solde final 2 368 575 FCFA (Excel : 2 368 575) OK
+
+Dépenses par site (= par projet) :
+  Wona           8 767 145 FCFA
+  Bagassi       11 780 968 FCFA
+  Manga          3 536 189 FCFA
+  Houndé         1 942 200 FCFA
+  Bureau         2 512 711 FCFA
+
+Dépenses par rubrique :
+  Salaires OM (versés, à rapprocher de la paie)                17 362 124 FCFA
+  Pièces de rechange                                            6 380 728 FCFA
+  Entretien et réparation                                       3 942 940 FCFA
+  Repas et restauration du personnel                            3 185 000 FCFA
+  Location de matériel (grue, groupe, poste à souder)           2 172 500 FCFA
+  Achat de granite (revente)                                    2 100 000 FCFA
+  Loyers (logements, bureaux)                                   1 766 090 FCFA
+  Transport d'engins et de matériel                             1 719 600 FCFA
+  Frais médicaux du personnel                                   1 255 800 FCFA
+  Factures fournisseurs payées en caisse (à vérifier)           1 251 638 FCFA
+  Alimentation caisse Bagassi                                     900 000 FCFA
+  Retraits DG (compte courant, à justifier)                       765 000 FCFA
+  Carburant                                                       610 000 FCFA
+  Travaux (plate-forme)                                           502 000 FCFA
+  Téléphone et internet                                           495 000 FCFA
+  Assurances                                                      410 240 FCFA
+  EPI et petit équipement                                         385 000 FCFA
+  Autres dépenses (à préciser)                                    322 500 FCFA
+  Électricité (et eau ONEA)                                       309 801 FCFA
+  Huiles et lubrifiants                                           293 500 FCFA
+  Transport du personnel                                          282 500 FCFA
+  Eau                                                             220 400 FCFA
+  Gardiennage et salubrité                                        218 430 FCFA
+  Petit équipement et consommables                                211 000 FCFA
+  Main-d'œuvre journalière                                        200 000 FCFA
+  Visites techniques et vignettes                                 187 010 FCFA
+  Fournitures de bureau                                           106 536 FCFA
+  Gaz                                                              11 000 FCFA
+
+Sans site dans l'Excel, mis sur Bureau (8) :
+  - Lavage de la benne 17 (15 000 FCFA)
+  - Achat de calendre a coller (10 000 FCFA)
+  - Collage de Ferado ben 16 bon 21 (35 000 FCFA)
+  - Visite medicale Bouda Lassane (60 000 FCFA)
+  - Visite medicale Baga Jean Paul (60 000 FCFA)
+  - Visite medicale Ouedraogo Nagomsiba (60 000 FCFA)
+  - Paiement d'assurance (320 740 FCFA)
+  - Achat de clef mecanique (4 040 FCFA)
+
+À refacturer ou avances à suivre (6) :
+  - Achat de Capteur pour pelle 4 : 65 000 FCFA (A Backcharger)
+  - Avance pour realisation de plate-forme : 451 800 FCFA (avance)
+  - Achat de demarreur pelle 4 : 150 000 FCFA (A back charger Soludar)
+  - Paiement de pompe pour pelle : 300 000 FCFA (A back charger Soludar)
+  - Paiement pour reparattion de Bull : 600 000 FCFA (Avance pour reparation de bull, sera deduit sur la premiere facture)
+  - Avance au forgeron pour travail sur le bull a wona : 400 000 FCFA (avance)
+
+Caisse enregistrée.
+Société utilisée : EPASIO
+Entrepôt créé : Magasin EPASIO
+Entrepôt : Magasin EPASIO | opération : Magasin EPASIO: Sortie magasin
+Catalogue magasin : 26 article(s) créé(s), 26 au total.
+Magasin enregistré (catalogue). Stock de départ : à charger à partir du fichier du logisticien.
+1. Commande SEMAFO de novembre (PO TEST-PO-11-2026)
+   S00029 confirmée, 4 lignes
+2. Commande fournisseur RAMDE pour le camion TT19 (tarif de test : 25 000 / h)
+   P00014 confirmée
+3. Affectation des engins (site, activité, commandes) et maintenance tous les 150 h sur DT-02-EP
+4. Opérateurs de test
+5. Relevés journaliers du 26/10 au 25/11 (heures, carburant, pannes)
+   81 relevés créés
+   DT-02-EP : quantité livrée = 256.5 h (somme des relevés)
+   TT05 : quantité livrée = 262.5 h (somme des relevés)
+   TT19 : quantité livrée = 270.0 h (somme des relevés)
+   TT19 : quantité reçue sur la commande fournisseur = 270.0 h
+6. Maintenance préventive (le compteur de DT-02-EP dépasse 150 h)
+   Demande créée : Révision DT-02-EP (256 h)
+7. Documents à échéance (alertes)
+   3 documents, dont 2 avec une activité d'alerte
+8. Retenues du mois pour RAMDE (repas de l'opérateur de TT19 : 26 jours × 2 000)
+   Avoir brouillon : 52 000 FCFA
+
+Données de TEST créées. Suivez la liste de vérification fournie avec ce script.
+Société utilisée : EPASIO
+Entrepôt : Magasin EPASIO | opération : Magasin EPASIO: Sortie magasin
+Catalogue magasin : 0 article(s) créé(s), 26 au total.
+Stock de départ chargé au 01/09/2026 (26 articles).
+Règles de stock minimum créées.
+Achat P00015 reçu : 4 pneus de dumper (stock mis à jour).
+20 bons de sortie validés pour 9 engins (septembre à novembre 2026).
+
+Stock restant :
+  Pneu dumper articulé (ADT)                4 Units
+  Pneu chargeuse                            1 Units  <-- SOUS LE MINIMUM (2)
+  Pneu niveleuse                            2 Units
+  Pneu camion benne                         6 Units
+  Pneu citerne                              2 Units
+  Pneu pick-up (LV)                         6 Units
+  Huile moteur 15W40                      390 L
+  Huile hydraulique                       250 L
+  Huile de pont et boîte (SAE 90)         160 L
+  Huile de transmission                   170 L
+  Liquide de refroidissement               80 L
+  Graisse                                  40 kg
+  Filtre à huile                           16 Units
+  Filtre à gasoil                          18 Units
+  Filtre à air                             10 Units
+  Filtre hydraulique                        8 Units
+  Dent de godet                             8 Units  <-- SOUS LE MINIMUM (12)
+  Flexible hydraulique                      7 Units
+  Boulon de roue                           40 Units
+  Batterie 12 V                             5 Units
+  Ampoule H4 12 V                          26 Units
+  Relais                                    9 Units
+  Gants de travail (paire)                 60 Units
+  Casque de chantier                       20 Units
+  Gilet haute visibilité                   30 Units
+  Chaussures de sécurité (paire)           15 Units
+
+Consommations par engin (valeur au prix indicatif) :
+  DT-03-EP                   7 714 000 FCFA
+  DT-02-EP                   4 066 000 FCFA
+  WL-03-EP                   3 400 000 FCFA
+  WL-02-EP                   1 878 750 FCFA
+  TT05                       1 397 500 FCFA
+  GR-04-EP                   1 380 500 FCFA
+  EX-01-EP                     875 000 FCFA
+  BULL D8R CAT 01              541 250 FCFA
+  CITERNE A EAU 01             204 000 FCFA
+
+Magasin de test enregistré.

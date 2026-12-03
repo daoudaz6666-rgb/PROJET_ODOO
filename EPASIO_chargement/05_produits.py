@@ -4,9 +4,9 @@ Produits EPASIO pour les devis : catégories, articles du catalogue (transport d
 citernes, flagman, sable, gravillons) et prix par défaut des produits de location.
 Sources : site epasio.com (métiers), facture N°85/10/2026, rapport financier de septembre (Sheet4, Camions).
 
-À lancer dans le SHELL Odoo.sh, après charger_donnees_epasio.py :
+À lancer dans le SHELL Odoo.sh, après 01_societe_et_factures.py :
     cd ~
-    odoo-bin shell < importer_produits_epasio.py
+    odoo-bin shell < 05_produits.py
 
 Ne crée que ce qui manque ; un prix par défaut n'est posé que si le prix actuel est à 0 ou 1 (valeur par défaut d'Odoo).
 """

@@ -15,7 +15,7 @@ Ce que fait le script, dans la société EPASIO :
 Solde final attendu : 2 368 575 FCFA (celui de l'Excel).
 
 À lancer dans le SHELL Odoo.sh, depuis le dossier EPASIO_chargement :
-    odoo-bin shell < 8_importer_caisse_epasio.py
+    odoo-bin shell < 06_caisse_mars_2026.py
 Pour effacer et recommencer : mettre MODE = "supprimer", relancer, puis remettre MODE = "creer".
 """
 import re
@@ -125,7 +125,7 @@ for nom in ["Wona", "Bagassi", "Manga", "Houndé", "Bureau"]:
     acc = Analytic.search([("name", "=", nom), ("plan_id", "=", plan_sites.id),
                            ("company_id", "in", [company.id, False])], limit=1)
     if not acc:
-        raise SystemExit("Compte analytique « %s » introuvable : lancez d'abord les scripts 1 et 3." % nom)
+        raise SystemExit("Compte analytique « %s » introuvable : lancez d'abord les scripts 01 et 03." % nom)
     SITES[nom] = acc
 
 # ---------------------------------------------------------------- journal de caisse
@@ -433,24 +433,23 @@ LIGNES = [
 
 # ---------------------------------------------------------------- création
 StLine = env["account.bank.statement.line"]
-lignes_crees = StLine
 par_site = defaultdict(float)
 par_rubrique = defaultdict(float)
 sans_site = []
 a_verifier = []
+vals_list, infos = [], []
 for ligne_xls, date, libelle, montant, site, commentaire in LIGNES:
     code, rubrique = classer(libelle + " " + commentaire)
     acc = compte(code)
-    vals = {
+    vals_list.append({
         "journal_id": journal.id,
         "date": date,
         "payment_ref": libelle + (" – " + commentaire if commentaire else ""),
         "amount": montant,
         "counterpart_account_id": acc.id,
         "narration": "Caisse.xlsx ligne %d | %s" % (ligne_xls, rubrique),
-    }
-    st = StLine.create(vals)
-    lignes_crees |= st
+    })
+    analytique = False
     if montant < 0:
         par_rubrique[rubrique] += -montant
         est_charge = acc.account_type.startswith("expense")
@@ -460,10 +459,19 @@ for ligne_xls, date, libelle, montant, site, commentaire in LIGNES:
             sans_site.append("%s (%s FCFA)" % (libelle, fcfa(-montant)))
         if analytique:
             par_site[analytique.name] += -montant
-            contrepartie = st.move_id.line_ids.filtered(lambda l: l.account_id == acc)
-            contrepartie.analytic_distribution = {str(analytique.id): 100}
         if "back" in norm(commentaire) or "avance" in norm(libelle + " " + commentaire):
             a_verifier.append("%s : %s FCFA (%s)" % (libelle, fcfa(-montant), commentaire or "avance"))
+    infos.append((acc, analytique))
+
+print("Enregistrement des %d mouvements de caisse (1 à 2 minutes)..." % len(vals_list))
+lignes_crees = StLine.create(vals_list)
+print("Mouvements enregistrés, affectation aux sites...")
+par_analytique = defaultdict(lambda: env["account.move.line"])
+for st, (acc, analytique) in zip(lignes_crees, infos):
+    if analytique:
+        par_analytique[analytique] |= st.move_id.line_ids.filtered(lambda l, a=acc: l.account_id == a)
+for analytique, mlines in par_analytique.items():
+    mlines.analytic_distribution = {str(analytique.id): 100}
 
 releve = Statement.create({
     "name": NOM_RELEVE,

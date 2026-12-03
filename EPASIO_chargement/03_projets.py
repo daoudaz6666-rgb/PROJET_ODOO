@@ -7,7 +7,7 @@ compte rendu de la DAF (trois projets miniers, un quatrième à venir).
 
 À lancer dans le SHELL Odoo.sh :
     cd ~
-    odoo-bin shell < importer_projets_epasio.py
+    odoo-bin shell < 03_projets.py
 
 Ne crée que ce qui manque (recherche par nom) : peut être relancé sans doublon.
 """

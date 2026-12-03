@@ -8,7 +8,7 @@ MODE = "catalogue" (production et développement)
     - catégories et 26 articles stockés du magasin : pneus, huiles, filtres, pièces d'usure,
       électricité, EPI. Sans prix ni quantité : le logisticien fournira son stock de départ.
 
-MODE = "catalogue" (base de DÉVELOPPEMENT seulement : crée des mouvements de stock qu'on ne peut plus effacer)
+MODE = "test" (base de DÉVELOPPEMENT seulement : crée des mouvements de stock qu'on ne peut plus effacer)
     - fait d'abord le catalogue, puis :
     - prix indicatifs, stock de départ au 01/09/2026 (inventaire), règles de stock minimum/maximum ;
     - une commande de 4 pneus de dumper chez Kon Tass Business, reçue le 15/10/2026 ;
@@ -16,7 +16,7 @@ MODE = "catalogue" (base de DÉVELOPPEMENT seulement : crée des mouvements de s
     - le stock de pneus de chargeuse finit sous son minimum, pour voir l'alerte.
 
 À lancer dans le SHELL Odoo.sh, depuis le dossier EPASIO_chargement :
-    odoo-bin shell < 9_magasin_epasio.py
+    odoo-bin shell < 07_magasin_catalogue.py
 """
 from datetime import datetime
 
@@ -38,7 +38,8 @@ def fcfa(x):
 
 warehouse = env["stock.warehouse"].search([("company_id", "=", company.id)], limit=1)
 if not warehouse:
-    raise SystemExit("Aucun entrepôt pour %s." % company.name)
+    warehouse = env["stock.warehouse"].create({"name": "Magasin EPASIO", "code": "EPA", "company_id": company.id})
+    print("Entrepôt créé : %s" % warehouse.name)
 stock_loc = warehouse.lot_stock_id
 sortie_type = env["stock.picking.type"]._epasio_sortie_magasin(warehouse)
 print("Entrepôt : %s | opération : %s" % (warehouse.name, sortie_type.display_name))

@@ -6,7 +6,7 @@ Sources : Facture N°85/10/2026 (SEMAFO), Paiement.xlsx, Points de factures four
 Rapport Financier de Septembre.xlsx, Caisse.xlsx, comptes rendus de recueil des besoins.
 
 À lancer dans le SHELL Odoo.sh (branche de développement d'abord) :
-    odoo-bin shell < charger_donnees_epasio.py
+    odoo-bin shell < 01_societe_et_factures.py
 
 Le script peut être relancé : il ne recrée pas ce qui existe déjà (recherche par nom).
 Toutes les factures sont créées en BROUILLON, pour vérification avant validation.

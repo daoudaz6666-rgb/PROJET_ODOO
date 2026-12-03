@@ -1,96 +1,51 @@
-# EPASIO – Scripts de chargement dans Odoo 19
+# EPASIO – Chargement des données dans Odoo 19 (Odoo.sh)
 
-Testés dans cet ordre sur une base Odoo 19 neuve, sans démonstration (comme la production).
+## En une commande
 
-## Avant de commencer
-
-1. Dans Odoo > Applications, installer : **Ventes, Achats, Maintenance, Facturation, Projet**, puis
-   (sans le filtre « Applications officielles ») **Burkina Faso - Accounting** et **EPASIO - Compléments**.
-2. Avec EDITOR, déposer ce dossier dans `src/user`, puis dans le SHELL :
+Dans le SHELL d'Odoo.sh :
 
 ```bash
-mv ~/src/user/EPASIO_chargement ~/
-cd ~/EPASIO_chargement
+cd ~/src/user/EPASIO_chargement
+bash charger_developpement.sh     # base de développement : vraies données + données de test
+bash charger_production.sh        # production : vraies données seulement
 ```
 
-## Ordre de lancement
+Chaque script affiche son résultat ; tout est aussi enregistré dans `chargement.log`.
+Les scripts ne recréent jamais ce qui existe déjà : on peut relancer sans risque.
 
-| N° | Commande | Ce qu'il fait | Résultat attendu |
+## Les fichiers, dans l'ordre
+
+| Fichier | Contenu | Résultat attendu | Production |
 |---|---|---|---|
-| 1 | `odoo-bin shell < 1_charger_donnees_epasio.py` | Société EPASIO + plan SYSCOHADA, analytique, client, 41 fournisseurs, 60 engins, commande et factures | Facture d'octobre 449 927 274 TTC ; « Données enregistrées. » |
-| 2 | `odoo-bin shell < 2_importer_engins_epasio.py` | 10 engins manquants (compacteurs, citernes, Komatsu) | « Total des engins : 70, dont 11 de sous-traitants » |
-| 3 | `odoo-bin shell < 3_importer_projets_epasio.py` | Plan « Métiers » et 4 projets (Wona, Bagassi, Manga, Houndé) | 4 projets |
-| 4 | `odoo-bin shell < 4_importer_contacts_epasio.py` | Vérifie le client et les fournisseurs (rien à créer après le n°1) | 0 créé : normal |
-| 5 | `odoo-bin shell < 5_importer_produits_epasio.py` | Catégories, produits du catalogue, prix par défaut | 17 produits de vente avec prix |
-| 6 | `odoo-bin shell < 6_donnees_test_epasio.py` | **TEST seulement** : un mois simulé (26/10 → 25/11/2026) | Facture de test 66 187 970 TTC |
-| 7 | `odoo-bin shell < 7_archiver_produits_demo.py` | **Base de développement seulement** : archive les produits de démonstration | — |
+| `00_installer_applications.py` | Ventes, Achats, Inventaire, Maintenance, Facturation, Projet, Employés, comptabilité Burkina Faso, EPASIO - Compléments, EPASIO - Magasin | « Applications installées. » | Oui |
+| `01_societe_et_factures.py` | Société EPASIO (SYSCOHADA, XOF, TVA 18 %), sites et activités, SEMAFO, 41 fournisseurs et RIB, facture N°85, factures de septembre, factures de pièces, paiements et retenues | « TTC 449 927 274 FCFA » | Oui |
+| `02_engins.py` | 70 engins (dont 11 de sous-traitants) | « 70, dont 11 de sous-traitants » | Oui |
+| `03_projets.py` | Plan Métiers et 4 projets : Wona (SEMAFO), Bagassi, Manga, Houndé | « 4 projet(s) » | Oui |
+| `04_contacts.py` | Contrôle des contacts (déjà créés par 01) | « Contacts enregistrés. » | Oui |
+| `05_produits.py` | 18 produits de vente et prix par défaut | « Produits enregistrés. » | Oui |
+| `06_caisse_mars_2026.py` | Caisse de mars 2026 (Caisse.xlsx) : 286 mouvements, chaque dépense sur son site | « solde final 2 368 575 FCFA … OK » | Oui |
+| `07_magasin_catalogue.py` | Entrepôt, opération « Sortie magasin », 26 articles du magasin (sans stock) | « Magasin enregistré (catalogue) » | Oui |
+| `DEV_supprimer_donnees_demo.py` | Supprime les factures et archive les produits de démonstration d'Odoo | « Produits de démonstration archivés » | **Non** |
+| `TEST_1_location_novembre.py` | Mois de location fictif (26/10 – 25/11/2026) : commande SEMAFO, sous-traitant RAMDE, 81 relevés, maintenance, documents, retenue | « Données de TEST créées » | **Non** |
+| `TEST_2_magasin.py` | Magasin fictif : stock de départ, achat de pneus reçu, 20 sorties sur 9 engins, alertes de minimum | « Magasin de test enregistré » | **Non** |
 
-Tous les scripts peuvent être relancés sans créer de doublons. Pour effacer les données du n°6 :
-mettre `MODE = "supprimer"` dans le fichier et le relancer.
+Les fichiers `DEV_` et `TEST_` ne doivent **jamais** être lancés en production.
+`TEST_1` peut être effacé (mettre `MODE = "supprimer"` et relancer) ; les mouvements de stock de `TEST_2` ne peuvent pas l'être.
 
-**En production : lancer 1 à 5, pas le 6, pas le 7.**
+## Prérequis
 
-## Sous-traitants propriétaires de camions (7)
+Les dossiers `epasio_complements` et `epasio_magasin` doivent être dans `src/user` (à côté de ce dossier).
 
-| Sous-traitant | Camions |
-|---|---|
-| RAMDE | TT19 |
-| Sourougou Salifou | TT20, TT21 |
-| Lalalé et Frère | TT22 |
-| Hassan Nitiema | TT23 |
-| Dailiz Transport | TT24, TT25, TT26 |
-| Boulangerie Matene Yedan | TT27, TT28 |
-| Sahel Innova Plus | TT29 |
+## Rappels
 
-Autres fournisseurs chargés (34) : prestataires (BZ Cleaning, Nerwaya Transport Logistics, Don Maike, EOKF,
-DONKINO BTP SARL, GTPB, Wendtoin, Entreprise Sombe, EJF, Soludar, Athena Space, GGK Group, LTL, Central des
-Affaires, Fluiconecto, Loro Tongo), restauration (Gout d'Afrique), transport du personnel (Wokevoin Bus) et
-fournisseurs de pièces (Construction Métallique Wend-Toumdé, Osher Group, Maintenance Solution, Palais des Jantes,
-Tans OTF, Auto Master, All Service Africa, Kon Tass Business, ICMG, Ouanga Ablassé, 2S Caterpillar, SFAE,
-Yatenga Informatique, Arouneson Global Service, Afrix Pro, G.Z Services).
+- Dépôt GitHub en **privé** : les scripts contiennent des RIB et des montants.
+- Ne pas mettre de fichiers .zip ou .xlsx dans le dépôt.
+- Avant un push, réglage de la branche : **« Update previous build »**, sinon la base repart de zéro.
+- Factures historiques : soit en écritures ouvertes (script 01), soit en soldes d'ouverture, jamais les deux.
 
-## Équipements (70 engins, Maintenance > Équipements)
+## Points à confirmer avec EPASIO
 
-| Catégorie | Engins |
-|---|---|
-| Dumper articulé (ADT) – 6 | DT-02-EP à DT-07-EP |
-| Excavatrice – 4 | EX-01-EP, EX-03-RB-EP, EX-05-EP, EX-06-EP |
-| Chargeuse – 6 | WL-02-EP à WL-06-EP, CHARGEUSE 966 CAT |
-| Niveleuse – 2 | GR-04-EP, NIVELEUSE 140 H |
-| Bulldozer – 9 | BULL D8R CAT 01 à 07, DZ-07-EP, BULL KOMATSU 155A-05 |
-| Pelle hydraulique – 2 | PELLE PC 345, PELLE PC 349 |
-| Compacteur – 5 | COMPACTEUR SMOOTH 01 à 03, COMPACTEUR SHEEP FOOT 01 et 02 |
-| Citerne – 4 | CITERNE A EAU 01 à 03, CITERNE A GASOIL 01 |
-| Tour d'éclairage – 2 | LP-01, LP-02 |
-| Camion benne – 30 | TT01 à TT30 (TT19 à TT29 : sous-traitants) |
-
-## Produits pour les devis (Ventes > Produits)
-
-| Produit | Unité | Prix par défaut (FCFA HT) |
-|---|---|---|
-| Location Dumper articulé (ADT) | heure | 126 000 |
-| Location Excavatrice | heure | 115 000 |
-| Location Chargeuse sur pneus | heure | 99 500 |
-| Location Niveleuse (grader) | heure | 69 850 |
-| Location Bulldozer | heure | 110 000 |
-| Location Pelle hydraulique | heure | 100 000 |
-| Location Compacteur | heure | 52 500 |
-| Location Citerne à gasoil | heure | 40 500 |
-| Location Citerne à eau | heure | 23 750 |
-| Location Camion benne | heure | 33 000 |
-| Location Tour d'éclairage | jour | 200 000 |
-| Flagman / Spotter | jour | 175 000 |
-| Mobilisation d'engin | forfait | 1 500 000 |
-| Transport de minerais (camion benne) | heure | 33 000 |
-| Transport de minerais (à la tonne) | tonne | à fixer |
-| Sable (fourniture et livraison) | m³ | à fixer |
-| Gravillons (fourniture et livraison) | m³ | à fixer |
-
-Le prix par défaut est le tarif le plus courant des fichiers. Le tarif réel dépend de l'engin et de
-l'activité : il se corrige sur chaque ligne de devis, selon le PO de la mine.
-
-## À confirmer avec EPASIO
-
-Propriétaire de TT30 · Komatsu 155A-05 = BULL D8R 05 ? · modèles des dumpers et marque des chargeuses WL ·
-prix du sable, des gravillons et du transport à la tonne · clients de Bagassi, Manga et Houndé ·
-« Don kino » = « DONKINO BTP SARL » ? · TVA de Nerwaya Transport.
+Propriétaire de TT30 ; Komatsu 155A-05 ou BULL D8R 05 ; modèles des dumpers ; marque des chargeuses ;
+prix du sable, des gravillons et du transport à la tonne ; clients de Bagassi, Manga et Houndé ; 4e projet ;
+Don kino ; TVA de Nerwaya ; tarif journalier ou horaire ; nombre de citernes à gasoil ;
+classement des dépenses de caisse par le comptable ; stock de départ réel du magasin (fichier du logisticien).

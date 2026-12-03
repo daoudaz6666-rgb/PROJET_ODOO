@@ -5,7 +5,7 @@ Source : fichiers Excel transmis (facture N°85/10/2026, rapport financier de se
 
 À lancer dans le SHELL Odoo.sh :
     cd ~
-    odoo-bin shell < importer_engins_epasio.py
+    odoo-bin shell < 02_engins.py
 
 Le script ne crée que ce qui manque (recherche par nom) : il peut être relancé sans doublon.
 """

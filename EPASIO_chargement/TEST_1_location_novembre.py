@@ -3,11 +3,11 @@
 Jeu de données de TEST EPASIO : un mois d'activité simulé (26/10 → 25/11/2026), pour vérifier
 chaque fonction avant la mise en production. Tout est marqué « TEST ».
 
-Prérequis : charger_donnees_epasio.py lancé, module « EPASIO - Compléments » installé.
+Prérequis : 01_societe_et_factures.py lancé, module « EPASIO - Compléments » installé.
 
 À lancer dans le SHELL Odoo.sh :
     cd ~
-    odoo-bin shell < donnees_test_epasio.py
+    odoo-bin shell < TEST_1_location_novembre.py
 
 Pour tout supprimer ensuite : mettre MODE = "supprimer" ci-dessous et relancer.
 """
@@ -21,7 +21,7 @@ DEBUT, FIN = date(2026, 10, 26), date(2026, 11, 25)
 
 company = env["res.company"].search([("name", "=", "EPASIO")], limit=1)
 if not company:
-    raise SystemExit("Société EPASIO introuvable : lancez d'abord charger_donnees_epasio.py.")
+    raise SystemExit("Société EPASIO introuvable : lancez d'abord 01_societe_et_factures.py.")
 if "epasio.releve" not in env:
     raise SystemExit("Installez d'abord le module « EPASIO - Compléments ».")
 env = env(context=dict(env.context, allowed_company_ids=company.ids, tracking_disable=True))
@@ -30,7 +30,7 @@ env = env(context=dict(env.context, allowed_company_ids=company.ids, tracking_di
 def trouver(model, nom, **dom):
     rec = env[model].search([("name", "=", nom)] + [(k, "=", v) for k, v in dom.items()], limit=1)
     if not rec:
-        raise SystemExit("%s « %s » introuvable : lancez d'abord charger_donnees_epasio.py." % (model, nom))
+        raise SystemExit("%s « %s » introuvable : lancez d'abord 01_societe_et_factures.py." % (model, nom))
     return rec
 
 

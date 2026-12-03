@@ -5,7 +5,7 @@ Sources : facture N°85/10/2026, Paiement.xlsx, Points de factures fournisseur d
 
 À lancer dans le SHELL Odoo.sh :
     cd ~
-    odoo-bin shell < importer_contacts_epasio.py
+    odoo-bin shell < 04_contacts.py
 
 Ne crée que ce qui manque (recherche par nom) : peut être relancé sans doublon.
 """
@@ -130,6 +130,6 @@ for nom, banque, compte, assujetti, cat in FOURNISSEURS:
 print("\nCréés : %(clients)d client(s), %(fournisseurs)d fournisseur(s), %(rib)d RIB." % crees)
 if not fp_non_assujetti:
     print("Position fiscale « Fournisseur non assujetti à la TVA » absente : à affecter plus tard "
-          "aux fournisseurs non assujettis (lancer charger_donnees_epasio.py ou la créer à la main).")
+          "aux fournisseurs non assujettis (lancer 01_societe_et_factures.py ou la créer à la main).")
 env.cr.commit()
 print("Contacts enregistrés.")
