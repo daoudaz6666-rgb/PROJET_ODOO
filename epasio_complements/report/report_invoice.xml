@@ -13,4 +13,21 @@
             </div>
         </xpath>
     </template>
+
+    <!-- Lignes de location : Nb engins et Heures avant la quantité -->
+    <template id="report_invoice_document_epasio_location" inherit_id="account.report_invoice_document">
+        <xpath expr="//th[@name='th_quantity']" position="before">
+            <t t-set="epasio_loc" t-value="any(l.epasio_location for l in o.invoice_line_ids)"/>
+            <th t-if="epasio_loc" name="th_epasio_nb" class="text-end"><span>Nb engins</span></th>
+            <th t-if="epasio_loc" name="th_epasio_heures" class="text-end"><span>Heures / engin</span></th>
+        </xpath>
+        <xpath expr="//td[@name='td_quantity']" position="before">
+            <td t-if="epasio_loc" name="td_epasio_nb" class="text-end">
+                <span t-if="line.epasio_location" t-field="line.epasio_nb_engins"/>
+            </td>
+            <td t-if="epasio_loc" name="td_epasio_heures" class="text-end">
+                <span t-if="line.epasio_location" t-field="line.epasio_heures"/>
+            </td>
+        </xpath>
+    </template>
 </odoo>

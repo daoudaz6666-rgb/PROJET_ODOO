@@ -10,3 +10,10 @@ Complète l'application Inventaire standard pour le logisticien :
 
 Tout le reste est standard : réceptions d'achats, stock restant, règles de stock minimum, inventaires physiques.
 Dépend de : stock, stock_account, purchase_stock, maintenance, epasio_complements.
+
+## Version 1.1 : imputation automatique au projet
+
+Quand l'engin est choisi sur un bon « Sortie magasin », le **projet** est rempli automatiquement :
+c'est le projet dont le compte analytique est le site actuel de l'engin (ex. engin à Wona → Projet Wona).
+À la validation, la valeur des articles sortis est imputée au projet (écriture analytique) et apparaît
+dans **Projet > Rentabilité > Autres coûts**. Un engin sans site bloque la validation avec un message.

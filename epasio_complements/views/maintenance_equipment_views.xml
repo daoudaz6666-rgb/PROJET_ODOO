@@ -14,6 +14,21 @@
                             <field name="epasio_sale_line_id"/>
                             <field name="epasio_purchase_line_id"/>
                         </group>
+                        <group string="Location (proposé sur les devis et factures)">
+                            <field name="epasio_code"/>
+                            <field name="epasio_propriete"/>
+                            <field name="epasio_product_id"/>
+                            <field name="epasio_tarif_vente"/>
+                            <field name="epasio_tarif_achat"/>
+                        </group>
+                        <group string="Prix de l'heure par activité">
+                            <field name="epasio_tarif_ids" nolabel="1" colspan="2">
+                                <list editable="bottom">
+                                    <field name="activite_id"/>
+                                    <field name="taux"/>
+                                </list>
+                            </field>
+                        </group>
                         <group string="Compteur et maintenance">
                             <field name="epasio_compteur_heures"/>
                             <field name="epasio_conso_horaire"/>

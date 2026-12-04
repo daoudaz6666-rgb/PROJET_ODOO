@@ -19,6 +19,41 @@ class MaintenanceEquipment(models.Model):
         domain="[('state', '=', 'purchase')]",
         help="Pour un engin loué à un sous-traitant : ligne de la commande fournisseur du mois.")
 
+    epasio_code = fields.Char(
+        "Code de suivi", index=True,
+        help="Code de l'engin dans le suivi journalier (ex. TT01, ADT 02, BULL1, WT03).")
+    epasio_propriete = fields.Selection(
+        [("epasio", "EPASIO"), ("location", "Location")], "Propriété",
+        compute="_compute_epasio_propriete", store=True, readonly=False,
+        help="EPASIO = engin de la société ; Location = engin loué à un tiers (sous-traitant, Soludar…).")
+    epasio_tarif_ids = fields.One2many("epasio.tarif", "equipment_id", "Prix de l'heure par activité")
+
+    @api.depends("partner_id")
+    def _compute_epasio_propriete(self):
+        for eq in self:
+            if eq.partner_id:
+                eq.epasio_propriete = "location"
+            elif not eq.epasio_propriete:
+                eq.epasio_propriete = "epasio"
+
+    def _epasio_taux(self, activite):
+        """Prix de l'heure de l'engin pour une activité, sinon son prix de l'heure général."""
+        self.ensure_one()
+        tarif = self.epasio_tarif_ids.filtered(lambda t: t.activite_id == activite)[:1]
+        return tarif.taux if tarif else self.epasio_tarif_vente
+
+    # Location : article et prix de l'heure proposés quand on choisit l'engin sur une ligne
+    epasio_product_id = fields.Many2one(
+        "product.product", "Article de location", domain="[('sale_ok', '=', True)]",
+        help="Article utilisé sur les devis, commandes et factures quand on choisit cet engin.")
+    epasio_tarif_vente = fields.Float(
+        "Prix de l'heure (client)", digits="Product Price",
+        help="Prix de l'heure (ou du jour) facturé au client pour cet engin. "
+             "Il peut être modifié sur chaque ligne (tarif propre à une activité).")
+    epasio_tarif_achat = fields.Float(
+        "Prix de l'heure (sous-traitant)", digits="Product Price",
+        help="Pour un engin d'un sous-traitant : prix de l'heure payé au propriétaire.")
+
     epasio_releve_ids = fields.One2many("epasio.releve", "equipment_id", "Relevés")
     epasio_document_ids = fields.One2many("epasio.document", "equipment_id", "Documents à échéance")
     epasio_compteur_heures = fields.Float("Compteur d'heures", compute="_compute_epasio_compteur")

@@ -50,6 +50,7 @@
                 <field name="reference"/>
                 <field name="epasio_equipment_id"/>
                 <field name="epasio_site_id" optional="show"/>
+                <field name="epasio_project_id" optional="show"/>
                 <field name="product_id"/>
                 <field name="quantity" sum="Total"/>
                 <field name="product_uom" groups="uom.group_uom"/>
@@ -94,10 +95,12 @@
                 <field name="epasio_equipment_id"/>
                 <field name="product_id"/>
                 <field name="epasio_site_id"/>
+                <field name="epasio_project_id"/>
                 <filter string="Ce mois-ci" name="ce_mois" date="date"/>
                 <separator/>
                 <filter string="Engin" name="grp_engin" context="{'group_by': 'epasio_equipment_id'}"/>
                 <filter string="Site" name="grp_site" context="{'group_by': 'epasio_site_id'}"/>
+                <filter string="Projet" name="grp_projet" context="{'group_by': 'epasio_project_id'}"/>
                 <filter string="Article" name="grp_article" context="{'group_by': 'product_id'}"/>
                 <filter string="Catégorie d'article" name="grp_categ" context="{'group_by': 'epasio_categ_id'}"/>
                 <filter string="Mois" name="grp_mois" context="{'group_by': 'date:month'}"/>

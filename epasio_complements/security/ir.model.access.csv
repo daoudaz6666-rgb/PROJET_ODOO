@@ -3,3 +3,6 @@ access_releve_user,epasio.releve user,model_epasio_releve,base.group_user,1,1,1,
 access_releve_manager,epasio.releve manager,model_epasio_releve,maintenance.group_equipment_manager,1,1,1,1
 access_document_user,epasio.document user,model_epasio_document,base.group_user,1,1,1,0
 access_document_manager,epasio.document manager,model_epasio_document,maintenance.group_equipment_manager,1,1,1,1
+access_tarif_user,epasio.tarif user,model_epasio_tarif,base.group_user,1,0,0,0
+access_tarif_manager,epasio.tarif manager,model_epasio_tarif,maintenance.group_equipment_manager,1,1,1,1
+access_tarif_account,epasio.tarif comptable,model_epasio_tarif,account.group_account_manager,1,1,1,1

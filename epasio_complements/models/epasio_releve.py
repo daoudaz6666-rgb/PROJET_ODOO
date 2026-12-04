@@ -21,6 +21,14 @@ class EpasioReleve(models.Model):
     heures = fields.Float("Heures", required=True)
     carburant = fields.Float("Carburant (L)")
     conso_horaire = fields.Float("L/h", compute="_compute_conso_horaire", store=True, aggregator="avg")
+    huile = fields.Float("Huile (L)")
+    pneus = fields.Integer("Pneus (nb)")
+    propriete = fields.Selection(related="equipment_id.epasio_propriete", store=True, string="Propriété")
+    taux_horaire = fields.Float("Prix de l'heure", digits="Product Price",
+                                compute="_compute_taux_horaire", store=True, readonly=False, precompute=True)
+    cout_location = fields.Float("Coût de location", digits="Product Price", compute="_compute_couts", store=True)
+    cout_carburant = fields.Float("Coût carburant", digits="Product Price", compute="_compute_couts", store=True)
+    cout_total = fields.Float("Coût total", digits="Product Price", compute="_compute_couts", store=True)
     etat = fields.Selection([
         ("operationnel", "Opérationnel"),
         ("panne", "En panne"),
@@ -50,6 +58,18 @@ class EpasioReleve(models.Model):
             releve.activite_id = releve.activite_id or equipment.epasio_activite_id
             releve.sale_line_id = releve.sale_line_id or equipment.epasio_sale_line_id
             releve.purchase_line_id = releve.purchase_line_id or equipment.epasio_purchase_line_id
+
+    @api.depends("equipment_id", "activite_id")
+    def _compute_taux_horaire(self):
+        for releve in self:
+            releve.taux_horaire = releve.equipment_id._epasio_taux(releve.activite_id) if releve.equipment_id else 0.0
+
+    @api.depends("heures", "taux_horaire", "carburant", "company_id")
+    def _compute_couts(self):
+        for releve in self:
+            releve.cout_location = releve.heures * releve.taux_horaire
+            releve.cout_carburant = releve.carburant * (releve.company_id.epasio_prix_carburant or 0.0)
+            releve.cout_total = releve.cout_location + releve.cout_carburant
 
     @api.depends("heures", "carburant")
     def _compute_conso_horaire(self):

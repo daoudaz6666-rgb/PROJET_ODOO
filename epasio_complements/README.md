@@ -24,3 +24,10 @@ la comptabilité restent dans le standard.
 
 Copier le dossier `epasio_complements/` à la racine du dépôt (`src/user`), commiter, pousser
 (`odoosh-push`), puis Applications > Mettre à jour la liste > installer « EPASIO - Compléments ».
+
+## Lignes de location (version 1.1)
+
+Sur les devis, commandes clients, factures et commandes fournisseurs, trois colonnes avant la quantité :
+**Engin**, **Nb engins**, **Heures**. Choisir l'engin propose son article et son prix de l'heure
+(fiche de l'engin, onglet « Affectation et heures »). Quantité = Nb engins × Heures, donc
+Total = Nb engins × Heures × Prix de l'heure. Les colonnes Nb engins et Heures figurent aussi sur la facture imprimée.

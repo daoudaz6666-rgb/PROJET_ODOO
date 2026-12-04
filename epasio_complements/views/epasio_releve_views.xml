@@ -11,6 +11,13 @@
                 <field name="activite_id" optional="show"/>
                 <field name="heures" sum="Total"/>
                 <field name="carburant" sum="Total"/>
+                <field name="huile" sum="Total" optional="show"/>
+                <field name="pneus" sum="Total" optional="show"/>
+                <field name="taux_horaire" optional="show"/>
+                <field name="cout_location" sum="Total" optional="show"/>
+                <field name="cout_carburant" sum="Total" optional="show"/>
+                <field name="cout_total" sum="Total" optional="show"/>
+                <field name="propriete" optional="show"/>
                 <field name="conso_horaire" optional="hide"/>
                 <field name="etat"/>
                 <field name="operateur_id" optional="show"/>
@@ -44,6 +51,8 @@
                     <filter name="par_activite" string="Activité" context="{'group_by': 'activite_id'}"/>
                     <filter name="par_engin" string="Engin" context="{'group_by': 'equipment_id'}"/>
                     <filter name="par_mois" string="Mois" context="{'group_by': 'date:month'}"/>
+                    <filter name="par_jour" string="Jour" context="{'group_by': 'date:day'}"/>
+                    <filter name="par_propriete" string="Propriété" context="{'group_by': 'propriete'}"/>
                 </group>
             </search>
         </field>
@@ -58,7 +67,10 @@
                 <field name="equipment_id" type="row"/>
                 <field name="date" interval="month" type="col"/>
                 <field name="heures" type="measure"/>
+                <field name="cout_location" type="measure"/>
                 <field name="carburant" type="measure"/>
+                <field name="cout_carburant" type="measure"/>
+                <field name="cout_total" type="measure"/>
             </pivot>
         </field>
     </record>

@@ -28,3 +28,12 @@ a_archiver.write({"active": False})
 env.cr.commit()
 print("Produits de démonstration archivés : %d" % len(noms))
 print("Produits actifs restants :", ", ".join(sorted(P.search([("active", "=", True)]).mapped("name"))))
+
+# Projets de démonstration (Construction de maison, Office Design...) archivés avec leurs tâches
+if "project.project" in env:
+    demo_projets = env["project.project"].browse(
+        env["ir.model.data"].search([("model", "=", "project.project")]).mapped("res_id")).exists()
+    demo_projets.task_ids.write({"active": False})
+    demo_projets.write({"active": False})
+    env.cr.commit()
+    print("Projets de démonstration archivés : %s" % (", ".join(demo_projets.mapped("name")) or "aucun"))
