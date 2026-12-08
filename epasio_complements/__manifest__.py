@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     "name": "EPASIO - Compléments",
-    "version": "19.0.1.2.0",
+    "version": "19.0.1.4.0",
     "category": "Operations/Maintenance",
     "summary": "Relevé journalier des engins, location (engins × heures × prix), maintenance par heures, alertes, mentions fiscales",
     "description": "Complète les applications standard (Ventes, Achats, Maintenance, Facturation) pour EPASIO. "

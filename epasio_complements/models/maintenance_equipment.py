@@ -58,6 +58,7 @@ class MaintenanceEquipment(models.Model):
     epasio_document_ids = fields.One2many("epasio.document", "equipment_id", "Documents à échéance")
     epasio_compteur_heures = fields.Float("Compteur d'heures", compute="_compute_epasio_compteur")
     epasio_conso_horaire = fields.Float("Consommation moyenne (L/h)", compute="_compute_epasio_compteur")
+    epasio_carburant_total = fields.Float("Carburant total (L)", compute="_compute_epasio_compteur")
     epasio_intervalle_revision = fields.Float(
         "Révision toutes les (h)", default=0.0,
         help="Crée une demande de maintenance préventive tous les N heures de fonctionnement. 0 = désactivé.")
@@ -71,6 +72,16 @@ class MaintenanceEquipment(models.Model):
             heures, litres = totaux.get(equipment, (0.0, 0.0))
             equipment.epasio_compteur_heures = heures
             equipment.epasio_conso_horaire = litres / heures if heures else 0.0
+            equipment.epasio_carburant_total = litres
+
+    def action_epasio_releves(self):
+        """Bouton « Heures » de la fiche : tous les relevés journaliers de l'engin."""
+        self.ensure_one()
+        action = self.env["ir.actions.act_window"]._for_xml_id("epasio_complements.epasio_releve_action")
+        action.update({"name": "Suivi journalier – %s" % self.name,
+                       "domain": [("equipment_id", "=", self.id)],
+                       "context": {"default_equipment_id": self.id, "search_default_par_mois": 1}})
+        return action
 
     def _epasio_equipe(self):
         """Équipe de l'engin, sinon la première équipe de la société, sinon une équipe créée."""

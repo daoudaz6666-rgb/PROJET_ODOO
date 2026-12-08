@@ -5,6 +5,11 @@
         <field name="model">maintenance.equipment</field>
         <field name="inherit_id" ref="maintenance.hr_equipment_view_form"/>
         <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_epasio_releves" type="object" class="oe_stat_button" icon="fa-clock-o">
+                    <field name="epasio_compteur_heures" string="Heures relevées" widget="statinfo"/>
+                </button>
+            </div>
             <xpath expr="//notebook" position="inside">
                 <page string="Affectation et heures" name="epasio">
                     <group>
@@ -31,6 +36,7 @@
                         </group>
                         <group string="Compteur et maintenance">
                             <field name="epasio_compteur_heures"/>
+                            <field name="epasio_carburant_total"/>
                             <field name="epasio_conso_horaire"/>
                             <field name="epasio_intervalle_revision"/>
                             <field name="epasio_heures_derniere_revision"/>
